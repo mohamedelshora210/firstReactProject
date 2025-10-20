@@ -1,0 +1,11 @@
+.icon
+{
+    width: 80px;
+    height: 4px;
+    background-color: rgb(44, 62, 80);
+    margin-inline: 13px;
+}
+.color
+{
+    color: rgb(44, 62, 80);
+}

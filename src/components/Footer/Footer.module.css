@@ -1,0 +1,26 @@
+.background
+{
+    background-color: #2C3E50;
+    color: white;
+}
+.backgroundFooter
+{
+    background-color: #1A252F;
+    color: white;
+}
+.icon
+{
+
+    font-size: 1.2.5rem;
+    border: 1px solid white;
+    padding: 5px;
+    text-align: center;
+    margin-inline: 5px;
+    border-radius: 50%;
+    transition: all .4s;
+    &:hover 
+    {
+        border: 1px solid #1ABC9C;
+        color: #1ABC9C;
+    }
+}
